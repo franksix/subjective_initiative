@@ -1,0 +1,15 @@
+# 私钥文件（严禁提交到公开仓库）
+*.key
+*.p12
+*.pfx
+
+# 超过 GitHub 100MB 单文件限制的视频（保留在本地和手机中）
+zui-clone/site/assets/mp4/
+
+# 日志与临时文件
+*.log
+.screenshots/
+
+# 系统文件
+.DS_Store
+Thumbs.db
